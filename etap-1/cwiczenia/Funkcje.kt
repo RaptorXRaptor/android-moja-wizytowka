@@ -1,19 +1,31 @@
 
-fun powitaj(imie: String) {
-    println("Czesc, $imie!")
-}
+fun birthdayGreeting(name: String = "Rover", age: Int): String {
+    val nameGreeting = "Happy Birthday, $name!"
+    val ageGreeting = "You are now $age years old!"
 
-fun dodaj(a: Int, b: Int): Int {
-    return a + b
+    return "$nameGreeting\n$ageGreeting"
 }
 
 fun main() {
 
-    powitaj("Kuba")
+    println("=== Zadanie 1 ===")
+    println(birthdayGreeting("Rover", 5))
 
-    val wynik1 = dodaj(10, 20)
-    val wynik2 = dodaj(15, 25)
+    
+    println()
+    println("=== Zadanie 2 ===")
+    println(birthdayGreeting("Rex", 2))
 
-    println("Pierwszy wynik: $wynik1")
-    println("Drugi wynik: $wynik2")
+    println()
+    println("=== Zadanie 3 ===")
+    println(birthdayGreeting(name = "Rex", age = 2))
+
+    println()
+    println("=== Zadanie 4 ===")
+    println(birthdayGreeting(age = 2, name = "Rex"))
+
+    println()
+    println("=== Zadanie 5 ===")
+    println(birthdayGreeting(age = 5))
+    println(birthdayGreeting(age = 2))
 }
